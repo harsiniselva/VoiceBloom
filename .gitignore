@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Trained models and datasets (large, and the datasets have their own terms)
+models/*.joblib
+models/*_report.json
+sep28k/
+clips/
+
+# Audio, labelled data and evaluation output
+recordings/
+labels/
+results/
+*.wav
+*.mp3
+*.m4a
+*.syll.grid
+*.mhtml
+*.rar
+
+# OS files
+.DS_Store
+Thumbs.db
